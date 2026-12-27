@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Altar de las Bestias</string>
+    <string name="app_full_title">El Altar de las Bestias</string>
+    <string name="app_subtitle">Modo Asimétrico v3.0 · 26 vs. 30</string>
+    <string name="nav_play">Jugar</string>
+    <string name="nav_decks">Mazos</string>
+    <string name="nav_matrix">Matriz</string>
+    <string name="nav_codex">Códice</string>
+    <string name="nav_sim">Simular</string>
+</resources>

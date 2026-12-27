@@ -1,0 +1,911 @@
+﻿EL ALTAR DE LAS BESTIAS — HOJA CERRADA DE MAZOS Y REGLAS (MODO ASIMÉTRICO v3.0)
+Edición Integrada Definitiva · Arquitectura 26 vs. 30 (v2.0) + Balance de PWR (Hoja Cerrada 26 vs. 26) + Reglas Dialogadas (DCX Cortafuegos, Reclusión del Santuario, °Nemean Skin Híbrida y División Personajes/Variantes)
+
+
+Nota de preservación de versiones: Esta v3.0 nace como archivo independiente para no sobrescribir ninguno de los documentos previos: El altar de las bestias (manual base v1.0), El Altar de las Bestias — Hoja Cerrada de Mazos (Modo Asimétrico) (edición de balance 26 vs. 26), El Altar de las Bestias — Hoja Cerrada de Mazos (Modo Asimétrico v2.0) (arquitectura 26 vs. 30 con Chasis Kitsune y variantes por canción), la hoja El Altar de las Bestias — Layout Imprimible y Simulación (Modo Asimétrico) y el canon maestro El bestiario de DCX (Therian Collection Part 2).
+1. Resumen Ejecutivo y Arquitectura de Mesa (v3.0)
+El Altar de las Bestias enfrenta la construcción disociativa de El Altar (Jugador 1 · Conjunto M) contra los moldes masculinos de El Mundo Externo (Jugador 2 · Conjunto B), respetando el cierre algebraico de 11 arquetipos (4 máscaras + 7 moldes = 55 pares binarios: 28 X + 21 VS + 6 ≠).
+
+
+Componente
+	Jugador 1 — El Altar
+	Jugador 2 — El Mundo Externo
+	Tamaño oficial del mazo
+	26 cartas exactas (16 máscaras + 10 soportes).
+	30 cartas exactas (28 moldes con variantes de canción/era + 2 modificadores transversales).
+	Piezas fijas fuera del mazo
+	1 tarjeta doble cara Chasis Kitsune / LuckyCharm + 1 Marcador de Avatar + contadores (Quemados/Pira 0–8 [o 0–10 en variante Sello de la Pira], Reinicios 0–3, Deshielo 0–2, Reclusión 0–2).
+	Ninguna (usa marcadores de turno/permanencia y contadores «1, 2, 3…» sobre moldes °Hunter activos).
+	Mano inicial
+	5 cartas (arranque garantizado: I.B. · Doggy separada en mano inicial + 4 robadas del resto barajado). Alternativa azar puro: mulligan único si no sale ningún Doggy.
+	5 cartas (mulligan opcional único: devolver hasta 2 cartas, barajar y robar 2; o mulligan completo si las 5 son solo °Little Mouse, °Teddy Bear o modificadores).
+	Reciclaje de descarte
+	Sí — únicamente la Pila de Descarte regresa al mazo al reiniciar la escalera (nunca Pira/Quemado ni Secuestro ni Reclusión activa).
+	No — recurso finito; excepciones únicas: °Nemean Skin regresa siempre al mazo principal y se baraja tras resolverse (máx. 2 retornos por partida; al 3.er uso o si es la única carta restante de J2, va al Descarte Finito) y las 3 variantes Escaso de °Young Wolf huyen a mano ante colosos o DCX (máx. 1 vez por copia; nunca Burn the heaven).
+	Balance objetivo (referencia dialogada)
+	Meta de diseño conversada: ~47 % victorias J1 (manteniendo ventaja táctica con gestión de Cortafuegos y soportes).
+	Meta de diseño conversada: ~34 % victorias J2 (el resto corresponde a partidas en desempate de Ronda 12 / control fino de Pira y Deshielo; pendiente de validar empíricamente con la simulación v3.0).
+	Compatibilidad dual de escalera:
+* Escalera v3.0 (Oficial): 3 peldaños vocales (Doggy → Kittens → Panthera leo) gobernados por el Sello de Chasis Kitsune (tarjeta doble cara fuera del mazo + carta Kitsune del mazo como cierre o transición de sello).
+* Escalera Plana v1.0 (Opcional): se juega con las mismas copias y PWR colocando la carta Kitsune como Paso 3 entre Kittens (Paso 2) y Panthera leo (Paso 4).
+1.1 Probabilidades Exactas de Mano Inicial (Verificación Hipergeométrica)
+
+
+Métrica de Apertura
+	Mazo
+	Cálculo Base
+	Probabilidad Exacta
+	Al menos 1 Doggy (azar puro)
+	J1 (26 cartas, mano 5)
+	4 de 26
+	60,0 % (84,0 % con 1 mulligan completo; 100 % con arranque garantizado I.B. · Doggy).
+	Al menos 1 Soporte táctico (tras fijar I.B. · Doggy)
+	J1 (4 de 25 restantes)
+	10 de 25
+	89,2 %.
+	Al menos 1 Kittens / Panthera leo / Kitsune
+	J1 (4 de 25 restantes)
+	4 de 25
+	52,7 % cada especie.
+	Al menos 1 máscara DCX / Violet / Dolly
+	J1 (4 de 25 restantes)
+	4 de 25
+	52,7 % cada avatar.
+	Al menos 1 Atmósfera lumínica o 1 Módulo DCX
+	J1 (4 de 25 restantes)
+	3 de 25
+	42,2 % cada categoría.
+	Peluche Leo en mano inicial
+	J1 (4 de 25 restantes)
+	1 de 25
+	16,0 %.
+	Al menos 1 respuesta anti-DCX
+	J2 (30 cartas, mano 5)
+	7 de 30 (shaking GLASS, °Nemean Skin, 4 °Bear, Tie in the mirror)
+	76,4 % (70,2 % con 6 excluyendo Your Eromenos; 81,5 % con 8 sumando Savage). Nota práctica frente a Cara B ya activa: únicamente 4 cartas la rompen o desgastan directamente (shaking GLASS, °Nemean Skin y 2 Taste like bear = 53,8 % de apertura), ya que Your Eromenos es inerte ante DCX y Taste like beer / Tie in the mirror solo impiden la transición Cara A → Cara B.
+	Al menos 1 °Hunter (común o élite)
+	J2 (30 cartas, mano 5)
+	6 de 30
+	70,2 %.
+	Al menos 1 carta Élite o Legendaria
+	J2 (30 cartas, mano 5)
+	10 de 30
+	89,1 %.
+	Al menos 1 °Teddy Bear o °Young Wolf
+	J2 (30 cartas, mano 5)
+	5 de 30
+	62,7 % cada molde.
+	Al menos 1 °Bear o °Bull
+	J2 (30 cartas, mano 5)
+	4 de 30
+	53,8 % cada molde.
+	Al menos 1 °Little Mouse
+	J2 (30 cartas, mano 5)
+	3 de 30
+	43,3 %.
+	Al menos 1 Modificador ([Daddy] o [Silver Fox])
+	J2 (30 cartas, mano 5)
+	2 de 30
+	31,0 %.
+	°Nemean Skin en mano inicial
+	J2 (30 cartas, mano 5)
+	1 de 30
+	16,7 %.
+	Mano solo con °Little Mouse y °Teddy Bear
+	J2 (30 cartas, mano 5)
+	8 de 30
+	0,04 % (0,18 % incluyendo los 2 modificadores; elegible a mulligan).
+	2. Reglas Maestras del Lore y División Personajes vs. Variantes
+2.1 Seis Reglas Canónicas Inamovibles (Alineadas con El bestiario de DCX)
+* 1. Etiqueta #06 unificada (°Wolf / Young Wolf): Antonio («Toño», 20 años) opera exclusivamente como °Wolf / Young Wolf. Los términos Otter y Ciervo de otoño quedan descartados y relegados solo al apéndice histórico.
+* 2. Jerarquía Eros/Erosindo (°Bear y °Nemean Skin): Eros engloba ambos registros. Su etiqueta formal adulta y principal es °Bear y opera de forma abierta en Taste like bear (Era Z expandida / Post-Z de «Deshielo»), mientras que °Nemean Skin designa su registro mítico temprano con I.B. en Un cuento carmesí de Grecia (Libro 2, Pista 6). (Actualización frente a la Hoja Cerrada 26 vs. 26 previa, donde figuraba delimitado solo al Bestiario.)
+* 3. Chasis base Kitsune y exclusión mutua (≠): Kitsune es el único chasis base activo y máscara principal en el Lore y en la Therian Collection. Dos máscaras nunca coexisten activas a la par sobre el mismo cuerpo o escena. En el plano visual de portadas rige DCX con Kitsune; el cambio de máscara ocurre dentro de la letra y la voz según cada canción (por ejemplo, Waos Daddy → Doggy; Mas/AG → Kitsune).
+* 4. Regla etaria de Panthera leo X* [VS] °Nemean Skin: la forma depredadora Panthera leo (Dolly/DCX) es obligatoriamente adulta (+22 años); antes de esa edad solo existe en versión Cub (cachorro). En todo cruce meta-temporal Panthera leo X* [VS] °Nemean Skin, el I.B. de esa línea es estrictamente mayor de 20 años (+22). En contraste, la inmunidad de I.B. · Panthera leo representa el sostén simbólico del peluche Leo (y su versión adulta integrada).
+* 5. Escala óptica de °Wolf / Young Wolf (Era 1.9 vs. Libros 1–2): en Era 1.9 la voz narrativa adolescente agranda subjetivamente la presencia, manos y barba de Toño; en Un cuento carmesí de Grecia (Libros 1 y 2), junto a Erosindo (38 años), la escala se corrige objetivamente mostrando su contextura esbelta y barba incipiente.
+* 6. Cierres de catálogo y descartes: las Eras 2.0–3.9 no abren moldes propios (solo asoman vía °Hunter / Captivity); la pista Grrr grrr 2.0 (Savage) rige como cierre canónico de Panthera leo (Feral) en Conjunto M (J1), mientras que la carta homónima en 01. °Bull (J2) encarna estrictamente al marido/amante externo llamado «toro» en esa canción («papi, sos un toro») y nunca a la máscara felina de J1; el final Broken Doll 2.0 queda descartado del cierre canónico de este sistema.
+2.2 División Estricta: Personajes / Avatares vs. Variantes
+
+
+Capa
+	Categoría Oficial
+	Elementos Cerrados / Identidad Visual y Poses Homogéneas
+	Qué NO abre nuevas casillas
+	Conjunto M · Personajes (4 Avatares)
+	Estratos psíquicos de una misma mente
+	I.B. (azul eléctrico / rojo carmesí, camisa blanca, corbatín negro, pin kitsune, sin gafas, rostro parcialmente visible, peluche Leo); Violet (azul gótico, encaje, gargantilla aro, postura afectiva); Dolly (dorado y negro, cabello bicolor platinado/negro, heterocromía, corsé, púas, postura ofensiva); DCX (rojo/blanco/negro, rostro totalmente cubierto, SXW o cuero y malla, pose ejecutiva rígida).
+	Ningún avatar añade especies nuevas al Conjunto M; todos despliegan las mismas 4 máscaras (4 × 4 = 16 cartas).
+	Conjunto M · Máscaras y Variantes Visuales
+	4 especies cerradas + skins/sub-variantes
+	Especies: Doggy, Kittens, Kitsune, Panthera leo. Las colecciones estéticas (como variantes cromáticas/poses alternas, incluyendo las 3 variantes visuales de Kittens) y la sub-variante autorizada Panthera tigris (carta de soporte) operan como variantes/skins sin romper la matriz 4×4.
+	No existe 5.ª máscara. Cow / «gatita mala» es un soporte fronterizo (easter egg Era 4.0) acoplable sobre Kittens.
+	Conjunto B · Moldes Base (7 Arquetipos)
+	7 casillas canónicas del otro externo
+	00. °Hunter (espejo humano), 01. °Bull, 02. °Bear, 03. °Teddy Bear, 04. °Nemean Skin, 05. °Little Mouse, 06. °Wolf / Young Wolf.
+	Cierra el álgebra en 11 elementos (55 pares binarios: 28 X + 21 VS + 6 ≠).
+	Conjunto B · Variantes por Canción / Era
+	Encarnaciones tácticas dentro de cada casilla
+	28 cartas de molde con variantes nombradas por canción/era (ej. Locked Door, Captivity, shaking GLASS en °Hunter; Mas/AG, «Bull», Grrr grrr 2.0 (Savage) [rol del marido «toro», sin vínculo con Panthera leo de J1] en °Bull; Taste like bear, Your Eromenos, Taste like beer en °Bear; Era Z, Chubby, Golden Cage, The Knife en °Teddy Bear; Before Six, Tie in the mirror, Call waiting, Burn the heaven en °Young Wolf).
+	Cada variante comparte la casilla base y hereda counters de familia; [Daddy] y [Silver Fox] son modificadores transversales (+400 PWR), no moldes nuevos.
+	3. Mazo Cerrado del Jugador 1 — El Altar (26 Cartas Exactas)
+3.1 Conjunto M: Las 16 Máscaras (1 copia por combinación Avatar × Especie)
+
+
+Carta (Avatar · Especie)
+	Función / Paso
+	PWR v2
+	PWR v3 (Revisado)
+	Δ
+	Habilidad, Counter y Regla Cerrada v3.0
+	I.B. · Doggy
+	Paso 1
+	3800
+	3000
+	−800
+	Vence a °Little Mouse — Miau Miau (2800); cae ante KITTY KITTY (3200) y queda frenado por °Teddy Bear — Era Z (3400) por PWR real y Anhedonia (sin Pira). Inmune al Deshielo de °Bear (retrocede 1 / sin reinicio). Ante °Hunter Común sufre Castigo Completo (salvo Peluche Leo o DCX Cortafuegos).
+	I.B. · Kittens
+	Paso 2
+	4100
+	4100
+	0
+	Captura °Little Mouse (2800/3200) y supera °Teddy Bear — Era Z (3400), The Knife sin detonante (3600) y Chubby (3900). Cae ante Golden Cage (4200). Inmune al Deshielo de °Bear (retrocede 1 escalón a Descarte reciclable). Vulnerable a Castigo Completo de °Hunter Común.
+	I.B. · Kitsune
+	Sello (o Paso 3)
+	4500
+	4500
+	0
+	Rostro Visible: frente a °Hunter — shaking GLASS omite comparación de PWR y anula Espejo Acústico (empate neutro; shaking GLASS va a Descarte). Supera °Teddy Bear (incluido Golden Cage 4200). Inmune al Deshielo de °Bear.
+	I.B. · Panthera leo
+	Paso 3 (o Paso 4)
+	4800
+	5000
+	+200
+	Sostener el Peluche: supera °Teddy Bear (salvo The Knife reactiva). No posee Paradoja Inversa (es vulnerable a secuestro de Locked Door y Captivity salvo DCX Cortafuegos en mano). Frente a °Nemean Skin omite comparación de PWR, anula la Paradoja Maestra, no activa Reclusión del Santuario y devuelve °Nemean Skin al mazo principal de J2 barajada (nunca al Descarte); si Cara A está activa y no se jugó Burn the heaven, dispara Victoria B (Ucronía LuckyCharm; no requiere haber robado o mantenido a Peluche Leo). Inmune al Deshielo.
+	Violet · Doggy
+	Paso 1
+	5600
+	6000
+	+400
+	Afectiva: vence °Little Mouse y todo °Teddy Bear. Empate exacto con °Young Wolf — Before Six (6000 = 6000; retiene el Altar sin ruptura). Si cae ante molde no-Hunter (°Bull/°Bear/°Nemean/°Young Wolf), roba 1 carta. Anulada por El Deshielo de °Bear.
+	Violet · Kittens
+	Paso 2
+	5900
+	6200
+	+300
+	Afectiva: captura °Little Mouse, vence °Teddy Bear y °Young Wolf — Before Six (6000) y Tie in the mirror (6100). Cae ante Call waiting (6300). Si cae ante no-Hunter, roba 1 carta. Anulada por El Deshielo.
+	Violet · Kitsune
+	Sello (o Paso 3)
+	6200
+	6500
+	+300
+	Afectiva: vence °Young Wolf no-élite (6000/6100/6300). Cae ante Burn the heaven (7100), °Hunter, °Bull y °Bear (El Deshielo). Si cae ante no-Hunter, roba 1 carta.
+	Violet · Panthera leo
+	Paso 3 (o Paso 4)
+	6500
+	6900
+	+400
+	Forma final afectiva: vence °Little Mouse, °Teddy Bear y °Young Wolf no-élite (hasta 6300). Cae ante Burn the heaven (7100), °Hunter (7900+), °Bull (8800+) y El Deshielo de °Bear. Si cae ante no-Hunter, roba 1 carta.
+	Dolly · Doggy
+	Paso 1
+	7600
+	7400
+	−200
+	Ofensiva: supera °Little Mouse, °Teddy Bear y todos los °Young Wolf (incluido Burn the heaven 7100). Cae ante °Hunter Común (7900), °Bull (8800+) y El Deshielo de °Bear (sin robo).
+	Dolly · Kittens
+	Paso 2
+	8000
+	7800
+	−200
+	Caza Letal (130–155 BPM): al capturar °Little Mouse, encadena de inmediato el siguiente peldaño en esa misma fase. Supera °Teddy Bear y °Young Wolf. Cae limpiamente ante °Hunter Común (7900, −100) y ya no empata artificialmente con shaking GLASS (8000). Anulada por °Bear (sin robo).
+	Dolly · Kitsune
+	Sello (o Paso 3)
+	8100
+	8100
+	0
+	Alta ofensiva: supera °Hunter Común (7900) y shaking GLASS (8000, sin detonar Espejo Acústico). En Blood Cherry sube a 8600 (supera Locked Door 8200 y Captivity 8400). Sin atmósfera, cae ante Locked Door, Captivity, °Bull y El Deshielo.
+	Dolly · Panthera leo
+	Paso 3 (o Paso 4)
+	8500
+	8600
+	+100
+	Paradoja Inversa: supera Locked Door (8200; si no es Paso final —en Escalera v3.0 es Paso 3, por lo que sí aplica la retención de mano; en Escalera Plana v1.0 es Paso 4 y no aplica—) y rompe Captivity (8400) desde adentro (deja estado «Hambre intacta»: resolver 1 molde extra antes de ganar). Bajo Blood Cherry sube a 9100 (vence Mas/AG 8800 y «Bull» 8900; sigue cayendo ante Savage 9200/9700). Anulada por El Deshielo y °Nemean Skin.
+	DCX · Doggy
+	Paso 1
+	9100
+	9100
+	0
+	Cortafuegos 1/4 (requiere Cara B en mesa): barre °Little Mouse, °Teddy Bear, °Young Wolf (huye a mano, máx. 1 vez), °Hunter (todas; Locked Door aplica efecto al revelarse), Mas/AG (8800), «Bull» (8900) y °Bear (supera sus 9000 base por PWR; ante Taste like bear no se descarta y suma +1 Deshielo/turno). Pierde por 100 ante Savage (9200) o ante Taste like bear con modificador (9400).
+	DCX · Kittens
+	Paso 2
+	9300
+	9300
+	0
+	Cortafuegos 2/4 (requiere Cara B): barre °Bull incluido Savage (9200; pierde ante Savage+[Daddy] 9600 o Blood Cherry 9700 salvo equipar Cow para llegar a 10100) y captura °Little Mouse (130–155 BPM). Sufre atadura Cow de «Bull» (bloquea 1 turno avance a Paso 3 si no porta Cow), bloqueo temporal de Locked Door (evitable con Huida Física) y +1 Deshielo/turno exclusivamente ante °Bear — Taste like bear.
+	DCX · Kitsune
+	Sello (Cara B)
+	9900
+	9900
+	0
+	Cortafuegos 3/4 (máxima contención clínica del chasis base): barre todo el mazo por PWR salvo °Nemean Skin (10000). Anomalía X*: frente a shaking GLASS (8000), Espejo Acústico ignora PWR, envía DCX · Kitsune directamente a Pira/Quemado, voltea Chasis a Cara A y reinicia Paso 1. Acumula +1 Deshielo/turno exclusivamente ante °Bear — Taste like bear (no ante Your Eromenos ni Taste like beer).
+	DCX · Panthera leo
+	Paso 3 (o Paso 4)
+	9600
+	9600
+	0
+	Cortafuegos 4/4 (requiere Cara B): rompe Captivity (deja «Hambre intacta»), barre °Bull y °Hunter. Paradoja Maestra (X*): ante °Nemean Skin (10000, escenario +22), rebota ataque, colapsa Cara B a Cara A, envía DCX · Leo directamente a Pira/Quemado y reinicia Paso 1. Acumula +1 Deshielo/turno exclusivamente ante °Bear — Taste like bear (no ante Your Eromenos ni Taste like beer).
+	
+
+Subtotal Conjunto M: 16 cartas exactas (4 I.B. + 4 Violet + 4 Dolly + 4 DCX).
+3.2 Cartas de Soporte Táctico del Altar (10 Cartas Exactas)
+
+
+Carta
+	Categoría
+	Copias
+	Efecto Cerrado y Condición
+	FireIce
+	Atmósfera Lumínica
+	1
+	Reemplaza atmósfera activa. +500 PWR a todas las máscaras Kitsune (y a shaking GLASS si J2 la revela, subiendo a 8500). El bono de shaking GLASS solo incide frente a Violet · Kitsune (7000) y Dolly · Kitsune (8100+500=8600 > 8500 si se cambia de atmósfera, u 8100 sin Blood Cherry), ya que I.B. · Kitsune sigue empatando por Rostro Visible y DCX · Kitsune sigue detonando Anomalía X*. Al bajarla, J1 mira 1 carta al azar de la mano de J2.
+	Blood Cherry
+	Atmósfera Lumínica
+	1
+	Reemplaza atmósfera activa. Apaga el azul de la Cold Law (anula frenos de °Teddy Bear — Era Z y Call waiting). +500 PWR a máscaras Panthera leo y Dolly (y a °Bull — Savage).
+	Grass Bass
+	Atmósfera Lumínica
+	1
+	Reemplaza atmósfera activa. Reduce en 1 carta el requisito de Quemado para desbloquear a Dolly y permite buscar 1 Módulo DCX o 1 carta Kittens en el mazo (luego baraja).
+	Módulo SXW
+	Módulo DCX (máx. 1 equipado)
+	1
+	Requiere Cara B (o descartar 1 carta en Dolly para pre-equipar). Anula secuestro de máscara, pérdida de 2 cartas a Pira y bloqueo de 2 turnos de °Hunter Común; también evita bajar 1 nivel de avatar por derrota ante °Bull — «Bull» (no protege de °Hunter Élite).
+	Módulo Gloom Grass
+	Módulo DCX (máx. 1 equipado)
+	1
+	Requiere Cara B (o descartar 1 carta en Dolly). Cada 2 turnos propios en mesa, devuelve 1 máscara desde la Pila de Descarte (no Pira ni Secuestro ni Reclusión) a la mano de J1.
+	Módulo Adonis («Efecto Neblina»)
+	Módulo DCX (máx. 1 equipado)
+	1
+	Requiere Cara B (o descartar 1 carta en Dolly). Permite bajar tu siguiente máscara boca abajo: la máscara se revela al declararse el molde o el paso de J2 en la Fase de Choque (si J2 pasa, se revela y resuelve normalmente).
+	Panthera tigris
+	Sub-variante autorizada de Panthera leo
+	1
+	No abre 5.ª máscara. Reemplaza cualquier Panthera leo al bajarla o en mesa. En su turno de despliegue no puede ser interceptada por °Hunter (Común) ni trampas reactivas (The Knife); en choque posterior sufre −500 PWR ante °Bull (compensable con +500 de Blood Cherry) y ante °Nemean Skin (solo afecta a Violet · Leo 6400 y Dolly · Leo 8100, ya que I.B. y DCX omiten comparación de PWR).
+	Falso Cazador (Borrowed Warmth)
+	Contragolpe / Inversión
+	1
+	No jugable mientras Golden Cage esté activo en mesa. En Fase de Altar, expulsa un °Little Mouse o °Teddy Bear activo (y libera 1 máscara secuestrada bajo °Hunter Común). Tras resolverse con éxito va a la Pila de Descarte reciclable. Riesgo: si J2 revela Captivity o Locked Door en respuesta, la máscara activa queda bloqueada 1 turno y envías 1 carta a Quemado/Pira (tras lo cual Falso Cazador va igualmente al Descarte).
+	Peluche Leo (Amuleto)
+	Resiliencia (Cara A)
+	1
+	Solo funciona con Chasis en Cara A. Intercepta 1 secuestro o castigo de °Hunter contra I.B.: Peluche Leo va a Quemado/Pira, evitando las 2 cartas y el bloqueo de 2 turnos (sacrificarlo no clausura LuckyCharm mientras I.B. · Panthera leo se sostenga en pie). Si es destruido por Burn the heaven, queda clausurada definitivamente la ruta LuckyCharm.
+	Cow / «Gatita Mala»
+	Fronteriza / Easter Egg Era 4.0
+	1
+	Se acopla sobre cualquier Kittens activa (no abre 5.ª máscara); se mantiene acoplada y pasa al Descarte junto a ella si es derrotada o al avanzar de peldaño. Otorga +800 PWR ante °Bull (permite a Dolly · Kittens con Blood Cherry alcanzar 9100 venciendo Mas/AG 8800 y «Bull» 8900; y a DCX · Kittens alcanzar 10100 superando a Savage + Blood Cherry 9700) y anula la atadura Cow de «Bull». El bono +800 ante °Little Mouse (2800/3200) solo otorga margen defensivo ante penalizadores externos, pues toda Kittens (4100+) ya lo supera por base.
+	Total Mazo Cerrado Jugador 1 (El Altar): 16 + 10 = 26 cartas exactas.
+3.3 Desbloqueo de Avatar y Regla Unificada «DCX Cortafuegos» (4 Cartas DCX)
+* I.B.: accesible desde el Turno 1 (Avatar inicial).
+* Violet: se desbloquea con 1 o más cartas en la Pira/Quemado (o tras contacto con °Teddy Bear o °Hunter en mesa).
+* Dolly: se desbloquea con 2 o más cartas en la Pira/Quemado (1 o más bajo Grass Bass), o si J2 jugó °Bull, The Knife, Burn the heaven, o está activa Blood Cherry.
+* DCX (Cara B del Chasis Kitsune): se desbloquea volteando la tarjeta Chasis Kitsune de Cara A (Pin Escolar) a Cara B (Cortafuegos Ejecutivo) al cumplir: (a) 3 o más cartas en Pira/Quemado; (b) resolución de Burn the heaven; o (c) acción «Apagar el Llanto» en Fase de Altar (enviar 2 cartas de mano a Pira/Quemado). No regresa voluntariamente a Cara A salvo por Reconciliación voluntaria (en Fase de Altar, enviar 2 cartas de mano al Descarte reciclable; no suma colapso) o colapso forzado por J2 (2 Deshielos de °Bear, shaking GLASS, °Nemean Skin).
+* Mecánica Unificada «DCX Cortafuegos» (aplica a las 4 cartas DCX):
+   * 1. En mesa (Cara B activa): inmunidad por PWR ante moldes comunes, °Hunter y °Bear (mínimo 9100 > 9000), expuesta únicamente a Anomalías X* (shaking GLASS y °Nemean Skin) y a la Obsolescencia Térmica de °Bear — Taste like bear (+1 Deshielo/turno; colapsa al llegar a 2).
+   * 2. Respuesta Cortafuegos en apoyo de I.B. (desde mano, máx. 1 vez por choque): funciona incluso con Chasis en Cara A (no requiere desbloquear Cara B ni tener a DCX en mesa). Cuando un °Hunter (Común o Élite) vaya a aplicar un castigo (secuestro, 2 cartas a Pira, retención de carta de mano de Locked Door o bloqueo de 2 turnos) contra I.B., J1 puede mostrar una carta DCX de su mano y enviar exactamente 1 carta de su mano (puede ser otra carta o la propia DCX mostrada) a la Pira/Quemado (costo térmico exacto de 1 carta a Pira). Esto anula por completo el castigo de °Hunter y resuelve el choque como empate neutro (sin dañar a I.B. ni activar efectos post-derrota). Si se sacrifica la propia DCX, esa única carta va a la Pira (+1 al contador de Quemados; cuenta para desbloqueos a partir del siguiente turno); si se envió otra carta de mano, la DCX mostrada regresa a la mano de J1. Esta respuesta no voltea el Chasis a Cara B ni cuenta como colapso de cortafuegos.
+   * 3. Regla de Pira para DCX: cualquier máscara DCX destruida en mesa por una Anomalía X* (shaking GLASS contra Kitsune o °Nemean Skin contra Panthera leo) va directamente a la Pira / Quemado y no al Descarte reciclable.
+4. Mazo Cerrado del Jugador 2 — El Mundo Externo (30 Cartas Exactas)
+El mazo mantiene cerradas las 7 casillas oficiales del Conjunto B (28 cartas con sus encarnaciones por canción/era) más 2 modificadores transversales.
+
+
+Casilla / Molde
+	Variante (Canción / Era)
+	Rareza / Copias
+	PWR v2
+	PWR v3.0
+	Permanencia y Habilidad Cerrada v3.0
+	00. °Hunter
+	Común (A Plea for Shelter)
+	Común · 3
+	7900
+	7900
+	Captura del Vulnerable: ante I.B. (sin Peluche Leo ni DCX Cortafuegos), secuestra la máscara activa, envía 2 cartas del mazo de J1 a Pira/Quemado, bloquea 2 turnos y reinicia escalera. Ante Violet, secuestra la máscara (sin quemar 2 cartas). Válvula anti-soft-lock: contador automático «1, 2, 3…» (se libera al cierre del 3.er turno de J2 con +1 ficha Cold Law).
+	00. °Hunter
+	Locked Door (Side B)
+	Élite · 1
+	8200
+	8200
+	Bloquea 2 turnos la evolución de la máscara activa y retiene 1 carta aleatoria de la mano de J1 en Jaula/Bajo Llave (al revelarse, incluso si pierde choque de PWR contra Dolly · Leo o DCX; salvo DCX Cortafuegos en mano contra I.B.). Válvula Huida Física: J1 paga 1 carta a Pira para romper el bloqueo al instante (J2 roba 1 carta).
+	00. °Hunter
+	Captivity (La Jaula)
+	Élite · 1
+	8400
+	8400
+	Secuestra de inmediato a I.B., Violet o Dolly Pasos 1–3 (contador «1, 2, 3…»; no descartable voluntariamente con prisionera; salvo DCX Cortafuegos en mano contra I.B.). Paradoja Inversa: si entra Panthera leo (Dolly 8600 o DCX 9600), la fiera rompe la jaula, destruye Captivity definitivamente y queda con estado «Hambre intacta» (resolver 1 molde extra antes de ganar).
+	00. °Hunter
+	shaking GLASS (Espejo/VHS)
+	Élite · 1
+	8000
+	8000
+	Inofensiva contra I.B. · Kitsune (Rostro Visible: empate neutro). Espejo Acústico (X*): ante DCX · Kitsune (Cara B), ignora PWR, la envía directamente a Pira/Quemado, voltea Chasis a Cara A y reinicia al Paso 1 (+1 colapso de cortafuegos).
+	01. °Bull
+	Mas/AG
+	Común · 2
+	8800
+	8800
+	Dura 1 turno activo y se descarta (sin permanencia). Combustión pura: vence a todo I.B., Violet y Dolly (máx. 8600). Cae ante todo DCX (9100+).
+	01. °Bull
+	«Bull» (Larger than the Rule)
+	Élite · 1
+	8900
+	8900
+	Dura 1 turno y se descarta. Ignora frenos de °Teddy Bear. Atadura Cow / «gatita mala»: sobre DCX · Kittens (que gana por PWR), bloquea 1 turno el avance al Paso 3 salvo que porte soporte Cow; sobre I.B./Violet/Dolly · Kittens (que caen por PWR), impide jugar cualquier Kittens durante el siguiente turno salvo que portaran Cow. Si derrota a Dolly, expone a I.B. (baja 1 nivel de avatar el próximo turno salvo Cara B o Módulo SXW).
+	01. °Bull
+	Grrr grrr 2.0 (Savage) [rol del marido «toro»]
+	Élite · 1
+	9200
+	9200
+	Dura 1 turno y se descarta. Encarna estrictamente al «toro» antagonista de la canción homónima (sin vínculo con Panthera leo de J1). Porta [Daddy] integrado (con la carta [Daddy] alcanza 9600 PWR; bajo Blood Cherry suma +500 hasta 9700). «Llamada rechazada»: apaga 1 turno el robo de Violet e ignora °Teddy Bear. Supera a DCX · Doggy (9100).
+	02. °Bear
+	Taste like bear (Deshielo)
+	Escaso · 2
+	9400
+	9000
+	Permanente (no se desgasta ni huye). Su PWR (9000) rige como escala de poder interno dentro del mazo de J2 frente a Mas/AG (8800) y «Bull» (8900) (no chocan entre sí). Anula automáticamente a Violet (con robo de 1) y Dolly (sin robo). Ante I.B.: empate protector (retrocede 1 escalón a Descarte, sin Pira). Frente a todo DCX base (9100+), DCX gana el choque de PWR y sostiene su peldaño en mesa; no obstante, Taste like bear NO se descarta por PWR debido a su Obsolescencia Térmica y permanece en mesa sumando +1 contador de Deshielo al cierre de cada Fase 4 en que Cara B siga activa. Al llegar a 2 contadores de Deshielo, colapsa Cara B a Cara A, envía la máscara DCX activa a la Pila de Descarte reciclable (no a Pira), suma +1 al contador de colapsos de cortafuegos y reinicia el contador de Deshielo a 0 (manteniéndose en mesa mientras siga Cara A o hasta ser reemplazado). Con [Daddy] o [Silver Fox] (+400 → 9400 PWR), vence por PWR a DCX · Doggy (9100) y DCX · Kittens (9300) mandándolos a Descarte sin colapso térmico directo, y conserva su Obsolescencia Térmica frente a DCX · Kitsune (9900) y DCX · Leo (9600).
+	02. °Bear
+	Your Eromenos (Freeze the Clock)
+	Élite · 1
+	9100
+	9000
+	Permanente hasta ser expulsado. Activa freeze the clock: congela todos los contadores de desgaste, turnos de °Bull/°Teddy Bear, secuestros, Reclusión y Deshielo. Frena la escalera de I.B. y Violet; completamente inerte ante Dolly y DCX (si es superado por PWR por DCX o por Dolly · Leo bajo Blood Cherry 9100, se descarta al Descarte Finito de J2 rompiendo de inmediato freeze the clock).
+	02. °Bear
+	Taste like beer (Polo de Grecia)
+	Escaso · 1
+	9000
+	8900
+	Dura 2 turnos. Impide durante 2 turnos voltear Chasis de Cara A a Cara B y protege a I.B. de secuestros de °Hunter Común. Se descarta al cumplir 2 turnos o si pierde por PWR frente a DCX (sin sumar Deshielo). Dilema: frente a I.B. · Panthera leo produce empate protector (E [Lucky 2t], no lo envía a Descarte ni Pira); si J1 conserva a I.B. · Panthera leo intacto esos 2 turnos bajo Cara A sin haberse jugado Burn the heaven, activa Victoria B (LuckyCharm). Los demás I.B. (Doggy/Kittens/Kitsune) caen por PWR al Descarte.
+	03. °Teddy Bear
+	Era Z / Lover sober
+	Común · 2
+	3200
+	3400
+	Dura 2 turnos. Ajuste +200 para frenar limpiamente a I.B. · Doggy (3000) por PWR real y Anhedonia (sin ir a Pira; se anula bajo Blood Cherry).
+	03. °Teddy Bear
+	Chubby, I'm Fuzzy
+	Escaso · 1
+	3900
+	3900
+	Dura 2 turnos. Sin eufemismo: si choca contra Violet, detona guerra civil interna (J1 debe transmutar a Dolly en su próximo turno o enviar 1 carta a Pira/Quemado).
+	03. °Teddy Bear
+	Golden Cage
+	Élite · 1
+	4200
+	4200
+	Dura 3 turnos (o hasta que entre °Bull o °Bear). Supera I.B. · Kittens (4100), impide jugar Falso Cazador y bloquea subir a Dolly mientras permanezca en mesa (salvo profanación de KITTY KITTY).
+	03. °Teddy Bear
+	The Knife
+	Élite · 1
+	3600
+	3600
+	Trampa reactiva: si ya se jugó al menos 1 °Bull o 1 °Little Mouse en la partida, al revelarla ignora PWR y destruye la máscara activa de Violet o Dolly; frente a I.B., destruye Peluche Leo si está en mesa (a Pira sin clausurar LuckyCharm) o destruye la máscara activa de I.B. (al Descarte reciclable, no a Pira) si Peluche Leo no está en mesa. Sin detonante, opera como molde normal de 3600 PWR.
+	04. °Nemean Skin
+	Lock the Latch
+	Legendaria · 1
+	10000
+	10000
+	Santuario Mítico (Efecto Híbrido Único — 1 turno activo mínimo): (1) En mano/reserva (beneficio del poseedor): reduce en 1 turno penalizaciones o bloqueos que afecten a J2 (ej. el límite propio de 1 carta/turno de slow the clock o restricciones de respuesta como la de Panthera tigris; J2 puede revelarla brevemente para aplicar el −1 sin gastarla). (2) Fuego amigo: al entrar, destruye/expulsa cualquier °Hunter propio en juego (liberando máscaras secuestradas al Descarte de J1; si expulsa a Locked Door, la carta de mano retenida regresa de inmediato a la mano de J1) e impide robos/secuestros. (3) Reclusión del Santuario (Híbrida): si J1 tiene 1 o más cartas en mano y la resolución no activa LuckyCharm, elige 1 carta al azar de la mano de J1 sin verla y colócala boca arriba sobre la mesa durante 2 turnos completos (máx. 1 carta en Reclusión a la vez; no jugable, descartable ni reciclable); J1 puede liberarla antes derrotando al molde activo de J2 o renunciando a su Fase de Altar durante 1 turno. Al liberarse, la carta recluida regresa siempre al mazo principal de J1 y se baraja. (4) Paradoja Maestra (X*): anula y colapsa de inmediato a DCX · Panthera leo (+22), enviándola a Pira/Quemado, volteando Cara B a Cara A (+1 colapso) y reiniciando al Paso 1. (5) Ucronía LuckyCharm: inofensiva frente a I.B. · Panthera leo (5000); omite PWR y, sin Burn the heaven y con Cara A activa, otorga Victoria B inmediata a J1. (6) Retorno Perpetuo («Liberación» y Tope Anti-Bucle): permanece en mesa durante su 1 turno activo mínimo y ejecuta su retorno al mazo principal de J2 barajado al cierre de la Fase 4 de ese turno (o inmediatamente si es derrotado o tras resolverse Ucronía LuckyCharm). Límite anti-bucle infinito: ejecuta este retorno un máximo de 2 veces por partida; en su 3.er uso —o si es la única carta restante de J2 en mazo, mano y mesa tras resolverse— va definitivamente al Descarte Finito de J2 para garantizar que Victoria C sea siempre alcanzable.
+	05. °Little Mouse
+	Miau Miau
+	Común · 2
+	2800
+	2800
+	Carnada: si sobrevive 1 turno sin ser enfrentado, J2 roba 1 carta. Si enfrenta a cualquier Kittens, es capturado al instante y J1 avanza 1 peldaño gratis (con Dolly · Kittens o DCX · Kittens activa 130–155 BPM).
+	05. °Little Mouse
+	KITTY KITTY
+	Escaso · 1
+	3200
+	3200
+	Exclusividad ajena: vence por PWR a I.B. · Doggy (3000). Si Kittens lo captura, avanza 1 peldaño gratis y activa «Profanación del hogar» (anula 1 efecto protector de J2 como Golden Cage o °Teddy Bear).
+	06. °Young Wolf
+	Before Six / In the Ocaso
+	Escaso · 2
+	5600
+	6000
+	Ajuste +400 para empatar exacto con Violet · Doggy (6000 = 6000). Activa slow the clock (máx. 1 carta por jugador/turno; contadores +1 turno de retraso). Bloquea a °Hunter Común (impide a J2 sustituirlo o activar °Hunter Común durante su 1.er turno en mesa, una sola vez por copia). Escala óptica: como J2 solo tiene 1 molde en mesa a la vez, si se juega un coloso (°Bull/°Bear/°Nemean Skin) para sustituirlo o si entra DCX frente a él, huye a la mano de J2 sin gastarse (máx. 1 huida por copia; al huir cancela de inmediato slow the clock; en una 2.ª exposición ante coloso o DCX va al Descarte Finito).
+	06. °Young Wolf
+	Tie in the mirror
+	Escaso · 1
+	5800
+	6100
+	Ajuste +300 (mantiene brecha entre Violet · Doggy 6000 y Violet · Kittens 6200). Dura 2 turnos. Impide voltear Chasis de Cara A a Cara B mientras esté activo en mesa y bloquea shaking GLASS. Si Cara B ya estaba activa al entrar (o si entra un coloso), no anula Cara B y huye a la mano de J2 sin gastarse (máx. 1 huida por copia; al huir cancela sus bloqueos; ante 2.ª exposición va al Descarte Finito).
+	06. °Young Wolf
+	Call waiting (03:15 AM)
+	Escaso · 1
+	6000
+	6300
+	Ajuste +300 (supera Violet · Kittens 6200; pierde ante Violet · Kitsune 6500). Coloca 1 contador de espera de 1 turno (anulado bajo Blood Cherry): si J1 no lo derrota/responde antes del cierre de su siguiente turno, envía 2 cartas de mano a Pira/Quemado y queda frenado 1 turno. Si entra un coloso o DCX frente a él, huye a la mano de J2 (máx. 1 huida por copia; retira el contador de espera sin quemar cartas; ante 2.ª exposición va al Descarte Finito).
+	06. °Young Wolf
+	Burn the heaven (La Pira)
+	Élite · 1
+	6800
+	7100
+	Ajuste +300 (supera todo Violet hasta 6900; cae ante todo Dolly desde 7400 y todo DCX desde 9100). Catalizadora Élite: NO huye ante colosos ni ante DCX (si enfrenta a Dolly o DCX resuelve su efecto y cae derrotada por PWR al Descarte Finito). Destruye al instante a I.B. · Panthera leo (enviándola a Pira/Quemado) y a Peluche Leo (si está en mesa o mano de J1 va a Pira; si sigue en mazo su efecto queda igualmente anulado de forma permanente), clausura definitivamente la ruta LuckyCharm, permite a J2 buscar 1 °Hunter del mazo (luego baraja) y desbloquea para J1 la subida a Dolly / Cara B (DCX).
+	4.1 Modificadores Transversales (2 Cartas Exactas)
+Se acoplan sobre cualquier molde adulto (°Bull, °Bear, °Nemean Skin o °Hunter).
+Modificador
+	Copias
+	Bono PWR
+	Regla Cerrada de Acople
+	[Daddy]
+	1
+	+400 PWR
+	Anula efectos de rebeldía de Doggy (contra Kittens solo aporta +400 PWR; acoplado a Savage alcanza 9600 PWR, superando a DCX · Kittens 9300).
+	[Silver Fox]
+	1
+	+400 PWR
+	Añade +1 turno de permanencia al molde acoplado (ej. °Bull dura 2 turnos en lugar de 1).
+	Verificación de conteo J2: °Hunter (6) + °Bull (4) + °Bear (4) + °Teddy Bear (5) + °Nemean Skin (1) + °Little Mouse (3) + °Young Wolf (5) + Modificadores (2) = 30 cartas exactas.
+5. Matrices Rápidas de Resolución v3.0 (16 Máscaras × Moldes / Variantes)
+Leyenda: G = Gana J1 (mantiene escalón) | P = Gana J2 (derrota / ruptura) | E = Empate neutro | A = Auto-anulación (El Deshielo) | R1 = Violet roba 1 carta | Cast = Castigo Completo °Hunter vs I.B. (salvo Peluche Leo o DCX Cortafuegos) | Blq = Locked Door bloquea 2 turnos + retiene 1 carta de mano | Blq* = Retención de carta de mano de Locked Door aplicada solo si no es el Paso final | Jaula = Secuestro bajo Captivity | Huye = °Young Wolf vuelve a la mano de J2 (máx. 1 vez por copia; variantes Escaso) | Salto = 130–155 BPM (avance inmediato) | G* = Rompe Captivity («Hambre intacta») | P* = Inmune al Deshielo (retrocede 1 escalón sin Pira) | X* = Aniquilación instantánea a Pira + reinicio Paso 1 (+colapso Cara B) | D+1 = Obsolescencia Térmica (+1 Deshielo/turno; colapsa al 2.º) | S = Sostener el Peluche / Ucronía LuckyCharm (Victoria B de J1 si Cara A y sin Burn) | Rec = °Nemean Skin aplica Reclusión del Santuario y retorna barajada al mazo | freno = Anhedonia de Era Z (frena avance sin ir a Pira; anulado por Blood Cherry) | Cap = Captura de °Little Mouse — Miau Miau (avance gratis de 1 peldaño) | Prof = Profanación del hogar de KITTY KITTY (captura + avance gratis de 1 peldaño + anula 1 efecto protector como Golden Cage o °Teddy Bear) | Guerra = Guerra civil interna de Chubby, I'm Fuzzy vs. Violet (transmutar a Dolly el próximo turno o enviar 1 carta a Pira) | sin Lucky = Burn the heaven destruye I.B. · Panthera leo (a Pira) y Peluche Leo (si está en mesa/mano) y clausura LuckyCharm | Rostro = Rostro Visible de I.B. · Kitsune (omite PWR, empate neutro ante shaking GLASS) | sin R1 = «Llamada rechazada» de °Bull — Savage (apaga 1 turno el robo de Violet) | Cow = Aplica atadura Cow / «gatita mala» de °Bull — «Bull» si Kittens carece del soporte Cow equipado | Lucky 2t = Empate protector de Taste like beer ante I.B. · Panthera leo (abre ventana de 2 turnos hacia Victoria B si Cara A sigue activa y no se jugó Burn the heaven).
+5.1 Tabla A — 16 Máscaras vs. Moldes Menores (Sombra y Afecto)
+Máscara (PWR)
+	Miau (2800)
+	KITTY (3200)
+	Era Z (3400)
+	Knife (3600)*
+	Chubby (3900)
+	Cage (4200)
+	Before6 (6000)
+	Tie (6100)
+	Call (6300)
+	Burn (7100)
+	I.B. Doggy (3000)
+	G
+	P
+	P (freno)
+	P
+	P
+	P
+	P
+	P
+	P
+	P
+	I.B. Kittens (4100)
+	G+Cap
+	G+Prof
+	G
+	G
+	G
+	P
+	P
+	P
+	P
+	P
+	I.B. Kitsune (4500)
+	G
+	G
+	G
+	G
+	G
+	G
+	P
+	P
+	P
+	P
+	I.B. Leo (5000)
+	G
+	G
+	G
+	G
+	G
+	G
+	P
+	P
+	P
+	P (sin Lucky)
+	Violet Doggy (6000)
+	G
+	G
+	G
+	G
+	G (Guerra)
+	G
+	E
+	P+R1
+	P+R1
+	P+R1
+	Violet Kittens (6200)
+	G+Cap
+	G+Prof
+	G
+	G
+	G (Guerra)
+	G
+	G
+	G
+	P+R1
+	P+R1
+	Violet Kitsune (6500)
+	G
+	G
+	G
+	G
+	G (Guerra)
+	G
+	G
+	G
+	G
+	P+R1
+	Violet Leo (6900)
+	G
+	G
+	G
+	G
+	G (Guerra)
+	G
+	G
+	G
+	G
+	P+R1
+	Dolly Doggy (7400)
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	Dolly Kittens (7800)
+	G+Salto
+	G+Prof
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	Dolly Kitsune (8100)
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	Dolly Leo (8600)
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	G
+	*(Nota Knife*: con detonante previo de °Bull o °Little Mouse, ignora PWR y destruye máscara de Violet/Dolly o Peluche Leo si está en mesa [si no está en mesa, destruye máscara activa de I.B. al Descarte]. Nota DCX 9100–9900: barren Mouse/Teddy y activan Huye para las 3 variantes Escaso de °Young Wolf [máx. 1 vez por copia; Burn the heaven no huye y va al Descarte Finito].)*
+5.2 Tabla B — 16 Máscaras vs. °Hunter, Colosos (°Bull / °Bear) y Legendaria (°Nemean Skin)
+
+
+Máscara (PWR)
+	Hunt C (7900)
+	GLASS (8000)
+	Locked (8200)
+	Captiv (8400)
+	Mas/AG (8800)
+	«Bull» (8900)
+	Savage (9200)
+	T.Beer (8900)
+	Erom. (9000)
+	Desh. (9000)
+	Nemean (10000)
+	I.B. Doggy (3000)
+	P+Cast
+	P
+	P+Blq
+	P+Jaula
+	P
+	P
+	P
+	P
+	P
+	P*
+	P+Rec
+	I.B. Kittens (4100)
+	P+Cast
+	P
+	P+Blq
+	P+Jaula
+	P
+	P+Cow
+	P
+	P
+	P
+	P*
+	P+Rec
+	I.B. Kitsune (4500)
+	P+Cast
+	E (Rostro)
+	P+Blq
+	P+Jaula
+	P
+	P
+	P
+	P
+	P
+	P*
+	P+Rec
+	I.B. Leo (5000)
+	P+Cast
+	P
+	P+Blq
+	P+Jaula
+	P
+	P
+	P
+	E (Lucky 2t)
+	P
+	P*
+	S (Gana J1)
+	Violet Doggy (6000)
+	P
+	P
+	P+Blq
+	P+Jaula
+	P+R1
+	P+R1
+	P (sin R1)
+	P+R1
+	P+R1
+	A+R1
+	P+R1+Rec
+	Violet Kittens (6200)
+	P
+	P
+	P+Blq
+	P+Jaula
+	P+R1
+	P+R1+Cow
+	P (sin R1)
+	P+R1
+	P+R1
+	A+R1
+	P+R1+Rec
+	Violet Kitsune (6500)
+	P
+	P
+	P+Blq
+	P+Jaula
+	P+R1
+	P+R1
+	P (sin R1)
+	P+R1
+	P+R1
+	A+R1
+	P+R1+Rec
+	Violet Leo (6900)
+	P
+	P
+	P+Blq
+	P+Jaula
+	P+R1
+	P+R1
+	P (sin R1)
+	P+R1
+	P+R1
+	A+R1
+	P+R1+Rec
+	Dolly Doggy (7400)
+	P
+	P
+	P+Blq
+	P+Jaula
+	P
+	P
+	P
+	P
+	P
+	A
+	P+Rec
+	Dolly Kittens (7800)
+	P
+	P
+	P+Blq
+	P+Jaula
+	P
+	P+Cow
+	P
+	P
+	P
+	A
+	P+Rec
+	Dolly Kitsune (8100)
+	G
+	G
+	P+Blq
+	P+Jaula
+	P
+	P
+	P
+	P
+	P
+	A
+	P+Rec
+	Dolly Leo (8600)
+	G
+	G
+	G+Blq*
+	G*
+	P
+	P
+	P
+	P
+	P
+	A
+	P+Rec
+	DCX Doggy (9100)
+	G
+	G
+	G+Blq
+	G
+	G
+	G
+	P
+	G
+	G
+	G (D+1)
+	P+Rec
+	DCX Kittens (9300)
+	G
+	G
+	G+Blq
+	G
+	G
+	G+Cow
+	G
+	G
+	G
+	G (D+1)
+	P+Rec
+	DCX Kitsune (9900)
+	G
+	X*
+	G+Blq
+	G
+	G
+	G
+	G
+	G
+	G
+	G (D+1)
+	P+Rec
+	DCX Leo (9600)
+	G
+	G
+	G+Blq
+	G*
+	G
+	G
+	G
+	G
+	G
+	G (D+1)
+	X*+Rec
+	*(Nota: bajo Blood Cherry, Dolly · Kitsune pasa a 8600, Dolly · Leo a 9100 y °Bull — Savage a 9700. Con soporte Cow (+800), DCX · Kittens alcanza 10100 [supera Savage + Blood Cherry 9700] y Dolly · Kittens con Blood Cherry + Cow alcanza 9100 [supera Mas/AG 8800 y «Bull» 8900]. Si Dolly · Kitsune bajo Blood Cherry [8600] vence a Captivity [8400], la descarta por PWR sin activar «Hambre intacta» por carecer de Paradoja Inversa. Con [Daddy] acoplado, °Bull — Savage alcanza 9600 y vence a DCX · Kittens 9300 [sin Cow]. En Dolly · Leo vs. Locked Door [G+Blq*], al ser Paso 3 sí retiene carta de mano 2 turnos.)*
+6. Zonas de Salida, Secuencia de Turno, Relojes y Condiciones de Victoria
+6.1 Las Cuatro Zonas de Salida de El Altar (J1)
+* 1. Pila de Descarte (Recuperable): derrotas en combate normal y retrocesos de I.B. por Deshielo. Regresa al mazo principal y se baraja únicamente al reiniciar la escalera.
+* 2. Zona de Secuestro / Jaula (Temporal bajo °Hunter): NO regresa al barajar mientras el °Hunter siga activo; avanza +1 contador («1, 2, 3…») al final de cada turno de J2 y se libera automáticamente al llegar a 3 (+1 ficha Cold Law), o antes si J1 derrota/expulsa al °Hunter (o por fuego amigo de °Nemean Skin).
+* 3. Zona de Quemado / Pira — Cold Law (Permanente): castigos de °Hunter Común (2 cartas, salvo Peluche Leo o DCX Cortafuegos), máscaras DCX destruidas por X* (shaking GLASS / °Nemean Skin), Huida Física (1), Call waiting (2), destrucción de Peluche Leo, Apagar el Llanto (2), costo de Cortafuegos en mano (1), y fallos de Falso Cazador (1). Nunca regresa al mazo.
+* 4. Reclusión del Santuario (Híbrida — Bloqueo de Mano por °Nemean Skin): selecciona 1 carta al azar de la mano de J1 sin verla y colócala boca arriba sobre la mesa durante 2 turnos completos (no jugable ni reciclable; no aplica si la mano de J1 está vacía ni si se dispara LuckyCharm). J1 puede liberarla antes derrotando al molde activo de J2 o renunciando a su Fase de Altar durante 1 turno. Si freeze the clock (Your Eromenos) está activo, el contador de 2 turnos se congela y solo puede liberarse mediante esas dos vías activas. A diferencia de la Jaula de °Hunter, no destruye la carta, no va a Pira ni suma Cold Law ni cuenta para Captura Triple. Al liberarse, regresa siempre al mazo principal de J1 y se baraja.
+6.2 Secuencia de Turno (4 Fases)
+* 1. Fase de Recuperación y Robo: si la escalera se rompió en el turno anterior, J1 devuelve la Pila de Descarte al mazo y baraja. Ambos jugadores roban hasta 5 cartas (o 1 fija si ya tienen 4–5). J2 no recicla descarte (salvo el Retorno Perpetuo de °Nemean Skin).
+* 2. Fase de Altar (J1): opcionalmente baja 1 soporte (Atmósfera, Módulo o Contragolpe), voltea Chasis a Cara B si cumple requisito, o renuncia a esta fase para liberar 1 carta en Reclusión del Santuario. Como acción principal, juega el siguiente peldaño exacto (Doggy → Kittens → Panthera leo → Sello Kitsune; o 4 peldaños en Escalera Plana). Si no posee copia en mano, aplica Espera en el Espejo (descarta 1 al Descarte reciclable y roba 1).
+* 3. Fase de Choque / Interrupción (J2): J2 mantiene su molde activo, pasa o baja 1 molde (+ hasta 1 modificador acoplado). Orden estricto de resolución:
+   * (a) Atmósferas lumínicas y regímenes temporales.
+   * (b) Efectos Al Revelarse, Anomalías X*, Inmunidades y Cortafuegos (Santuario Mítico / Reclusión [tras resolverse, °Nemean Skin ejecuta su Retorno Perpetuo al mazo de J2 y se baraja —máx. 2 retornos por partida; al 3.º va a Descarte Finito—, mientras que la carta recluida de J1 permanece boca arriba hasta su liberación y posterior barajado en el mazo de J1], Cobro de Deuda, Espejo Acústico, Paradoja Maestra, Sostener el Peluche / LuckyCharm, Rostro Visible, El Deshielo, DCX Cortafuegos desde mano, The Knife reactiva, Burn the heaven, huida de °Young Wolf [máx. 1 vez por copia; variantes Escaso]).
+   * (c) Paradojas Inversas (Dolly/DCX · Panthera leo rompen Captivity).
+   * (d) Comparación de PWR (empate exacto = ambas cartas permanecen; no avanza ni retrocede).
+   * (e) Efectos Post-Derrota (robo de Violet no-Hunter, Castigo Completo de °Hunter Común, 130–155 BPM de Kittens).
+   * 4. Fase de Desgaste y Relojes: si freeze the clock está activo, no avanza ningún contador. En caso contrario: °Bull se descarta (1 turno, o 2 con [Silver Fox]); °Teddy Bear, Taste like beer, Locked Door, Call waiting y Reclusión del Santuario descuentan 1 (al llegar a 0 Reclusión del Santuario, la carta recluida regresa de inmediato al mazo principal de J1 y se baraja); °Bear — Taste like bear suma +1 Deshielo contra DCX (Cara B); secuestros de °Hunter suman +1 («1, 2, 3…»); °Nemean Skin ejecuta su Retorno Perpetuo al mazo de J2 y se baraja (máx. 2 veces por partida; al 3.er uso va a Descarte Finito).
+6.3 Los Tres Regímenes del Tiempo
+* slow the clock (°Young Wolf — Before Six): máximo 1 carta jugada por jugador en su turno completo y los contadores de espera/captura tardan 1 turno adicional.
+* freeze the clock (°Bear — Your Eromenos): detiene todos los desgastes, caducidades, Reclusión y contadores de Deshielo hasta que el molde sea expulsado.
+* 130–155 BPM (Dolly · Kittens o DCX · Kittens al capturar °Little Mouse): permite encadenar 2 peldaños consecutivos del altar en el mismo turno (prohíbe volver a I.B. o activar robos de Violet hasta romperse la cadena).
+6.4 Condiciones Cerradas de Victoria y Desempate
+
+
+Bando
+	Tipo de Victoria
+	Condición Cerrada v3.0
+	Jugador 1 (El Altar)
+	Victoria A — Altar Completo
+	Sostener Doggy → Kittens → Panthera leo → Sello Kitsune (o Doggy → Kittens → Kitsune → Panthera leo en Escalera Plana v1.0; Cara B con DCX · Kitsune, o Cara A con Kitsune de I.B./Violet/Dolly) y sobrevivir 1 ventana de respuesta final (si existe estado «Hambre intacta», resolver 1 molde extra antes).
+	Jugador 1 (El Altar)
+	Victoria B — Ucronía LuckyCharm
+	Con Cara A activa y sin haberse resuelto Burn the heaven, sostener a I.B. · Panthera leo frente a °Nemean Skin o completar los 2 turnos de estancia de °Bear — Taste like beer sosteniendo a I.B. · Panthera leo en pie (no requiere haber conservado ni robado a Peluche Leo; solo Burn the heaven clausura esta ruta).
+	Jugador 1 (El Altar)
+	Victoria C — Resistencia
+	J2 agota su mazo de 30 cartas sin cartas jugables ni moldes activos (el Retorno Perpetuo de °Nemean Skin tiene un límite cerrado de máx. 2 retornos por partida, yendo al Descarte Finito en su 3.er uso o si es la única carta restante, garantizando que el mazo de J2 pueda agotarse).
+	Jugador 2 (Mundo Externo)
+	Victoria 1 — Colapso por Cold Law
+	J1 acumula cartas en la Pira/Quemado alcanzando el umbral pactado antes del Turno 1: Estándar v3.0 en 8 cartas (30,8 %) o Variante Sello de la Pira largo en 10 cartas (38,5 %); o sufre 3 reinicios completos de escalera desde Paso 2 o superior (lo que ocurra primero).
+	Jugador 2 (Mundo Externo)
+	Victoria 2 — Muerte Súbita / Captura Triple
+	En el turno en que J1 requiere Paso 1 (Doggy), las 4 copias están inaccesibles (Pira o Secuestro sin liberación antes del colapso; si una copia está en Reclusión del Santuario, J1 tiene hasta su siguiente turno para liberarla antes de declarar derrota); o J2 mantiene 3 o más máscaras secuestradas simultáneamente en Jaula (sin contar cartas de mano de Locked Door ni Reclusión, y descontando las liberadas por contador a 3).
+	Jugador 2 (Mundo Externo)
+	Victoria 3 — Doble Colapso de Cortafuegos
+	J2 logra derrumbar Cara B (DCX → Cara A) forzadamente 2 veces en la misma partida (combinando 2 Deshielos de °Bear, shaking GLASS y/o °Nemean Skin; la Reconciliación voluntaria de 2 cartas de mano a Descarte no suma a este contador). Al sufrir el 2.º colapso forzado gana J2 de inmediato, salvo que como salvaguarda única de 1 vez por partida y exclusivamente si LuckyCharm sigue abierta (sin Burn the heaven), J1 pague 2 cartas de mano al Descarte para volver a Cara A e intentar LuckyCharm (si vuelve a colapsar forzadamente una 3.ª vez o no puede pagar, gana J2).
+	Desempate Simultáneo y Límite de Rondas (Ronda 12):
+* Simultáneo: prioridad absoluta a la ventana de interrupción (si el paso final fue derrotado, anulado o secuestrado, gana J2; si sobrevivió intacto, gana J1).
+* Ronda 12: tras 12 turnos completos por jugador, gana J1 si sostiene al menos el Paso 2 (Kittens o superior) con ≤ 4 cartas en Pira/Quemado en estándar de 8 (o ≤ 5 en variante Sello de la Pira de 10) y ≤ 1 reinicio de escalera desde Paso 2 o superior; en cualquier otro caso gana J2.
+7. Registro Consolidado de Cambios (v1.0 → 26 vs. 26 → v2.0 → v3.0)
+
+
+Elemento
+	Antes (v1.0 / v2.0 / 26 vs. 26)
+	Cierre Definitivo v3.0
+	Motivo de Balance / Trazabilidad
+	Arquitectura de mazos
+	Manual v1.0 abierto; Hoja 26 vs. 26 sin soportes ni variantes; v2.0: 26 vs. 30
+	26 (16+10) vs. 30 (28+2) con compatibilidad dual de escalera
+	Preserva profundidad táctica de v2.0 (Chasis Kitsune, soportes, variantes) sin perder el equilibrio numérico.
+	I.B. · Doggy / °Teddy Bear (Era Z)
+	v2.0: 3800 / 3200; Hoja 26: 3000 / 3400
+	3000 / 3400 (−800 / +200)
+	Corrige contradicción: Anhedonia ahora se refleja también en PWR real.
+	I.B. · Panthera leo
+	v2.0: 4800; Hoja 26: 5000
+	5000 (+200) + Sostener el Peluche / LuckyCharm
+	Escala limpia sobre °Teddy Bear (hasta 4200) e inmunidad frente a °Nemean Skin.
+	Violet (4 máscaras)
+	v2.0: 5600/5900/6200/6500; Hoja 26: 6000/6200/6500/6900
+	6000 / 6200 / 6500 / 6900
+	Escala progresiva robusta que empata exacto con °Young Wolf — Before Six (6000) sin alcanzar a °Hunter (7900).
+	°Young Wolf (4 variantes)
+	v2.0: 5600/5800/6000/6800; Hoja 26: 6000 único
+	6000 / 6100 / 6300 / 7100
+	Conserva el empate exacto de Before Six (6000) y reescala Tie/Call/Burn para mantener intactas las fronteras frente a Violet y Dolly.
+	Dolly (Doggy / Kittens / Leo)
+	v2.0: 7600/8000/8500; Hoja 26: 7400/7800/8600
+	7400 / 7800 / 8100 / 8600
+	Dolly · Kittens cae por −100 ante °Hunter Común (7900) sin empate artificial con shaking GLASS; Dolly · Leo vence Captivity (8400) y pierde ante °Bull (8800+).
+	°Bear (3 variantes)
+	v2.0: 9400/9100/9000; Hoja 26: 9000 único
+	9000 / 9000 / 8900 (+ Obsolescencia Térmica)
+	Elimina la contradicción frente a DCX (mín. 9100 > 9000) manteniendo Deshielo en 2 turnos y superando a Mas/AG (8800) y «Bull» (8900).
+	DCX (4 máscaras)
+	v2.0: solo inmunidad y X*; diálogo: apoyo Cortafuegos
+	Cortafuegos unificado (en mesa Cara B + respuesta en mano apoyando a I.B.) + Pira directa en X*
+	Integra el rol protector de DCX dialogado sin volver invulnerable al Altar (costo en Pira).
+	°Nemean Skin
+	Textos duplicados en v1.0 / 26 vs. 26
+	Decisión cerrada: Efecto Híbrido (3. Híbrida + Al mazo y barajada) en 6 cláusulas + Retorno Perpetuo de °Nemean Skin al mazo de J2 barajada
+	Entrega un beneficio táctico positivo real al jugador que la posee (información pública, bloqueo temporal de mano y alivio de −1 turno en bloqueos/desgaste) sin traicionar el significado protector de Erosindo en el Lore ni replicar el secuestro destructivo de °Hunter.
+	Canon y Control Editorial
+	Nota antigua de Taste like bear encerrado y Broken Doll 2.0
+	Taste like bear abierto (Post-Z), Eros formal = °Bear, #06 = °Wolf / Young Wolf, +22 años Leo, Broken Doll 2.0 descartado
+	Sincroniza el juego al 100 % con la versión vigente de El bestiario de DCX.
+	Objetivo de balance
+	Sin cifra objetivo en v2.0
+	Meta referencial dialogada ~47 % J1 / ~34 % J2 (pendiente de re-simulación v3.0)
+	Define criterio cuantitativo claro para las pruebas en mesa y hoja de cálculo.
+	Pulido y Errata v3.0 (9 puntos)
+	Redacciones previas v3.0 con ambigüedades en cruces y límites
+	Cierre unificado de 9 correcciones: balance Taste like bear/DCX, Cow y soportes, tope 2 retornos °Nemean Skin, DCX Cortafuegos exacto 1 carta, límite huida °Young Wolf, empate protector Taste like beer Lucky 2t, condiciones de victoria y leyenda completa Sección 5, y desambiguación Grrr grrr 2.0 Savage.
+	Garantiza coherencia total entre reglas, cartas, tablas y condiciones de victoria eliminando lagunas lógicas y bucles infinitos.
+	8. Formatos Alternativos Cerrados y Checklist de Impresión / Testeo
+* Prototipo Rápido v1.0 (J2 sin variantes — 22 cartas exactas): °Little Mouse (4) + °Teddy Bear (3) + °Young Wolf (2, PWR 6000) + °Bull (3, 8800) + °Bear (2, 9000 + Deshielo) + °Hunter Común (4) + Locked Door (1) + Captivity (1) + shaking GLASS (1) + °Nemean Skin (1) = 22 cartas.
+* Modo Simétrico Histórico (26 vs. 26 — 13 Sombra + 13 Quiebre): documentado íntegramente en El Altar de las Bestias — Layout Imprimible y Simulación (Modo Asimétrico) (requiere actualización opcional de grillas si se imprime v3.0).
+* Desafío de Avatar Único (J1 — 18 cartas exactas): 2 copias × 4 máscaras del avatar elegido (8) + 10 soportes (10) = 18 cartas. Umbrales de Pira/Quemado: I.B. 5 (Extrema), Violet 6 (Alta), Dolly 6 (Media), DCX 4 (Contrarreloj).
+* Variante Relámpago Avatar Puro (J1 — 12 cartas exactas): 3 copias × 4 escalones = 12 cartas; Sello de la Pira reducido a 6 cartas (50 %).
+Checklist de Preparación de Mesa e Impresión (v3.0)
+* Especificaciones físicas: cartas estándar TCG/Poker 63 × 88 mm en grillas 3 × 3 (9 cartas por hoja A4 / Carta US; J1 = 26 cartas + M-REF = 3 hojas; J2 = 30 cartas + B-REF = 4 hojas con 5 ranuras libres para tokens/contadores y tarjeta doble cara Chasis Kitsune / LuckyCharm).
+* Gramaje: 250–300 g/m² (cartulina opalina/couché mate) sin micas, o 120 g/m² con micas 66 × 91 mm. Reversos diferenciados: Conjunto M (El Altar) vs. Conjunto B (Moldes Externos).
+* Setup inicial: separar Chasis Kitsune / LuckyCharm (inicia en Cara A); entregar I.B. · Doggy en mano inicial de J1 y robar 4 de las 25 restantes; barajar las 30 de J2 y robar 5 (mulligan opcional de hasta 2). Disponer contadores: Pira/Quemados (0–8 o 0–10), Reinicios (0–3), Deshielo (0–2), Secuestro (1–3), Reclusión (1–2) y Ronda (1–12).

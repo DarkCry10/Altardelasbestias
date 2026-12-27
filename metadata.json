@@ -1,0 +1,6 @@
+{
+  "name": "El Altar de las Bestias",
+  "description": "Juego de cartas táctico asimétrico v3.0 (26 vs. 30 cartas) con matriz de resolución, códice del bestiario y simulador de balance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
